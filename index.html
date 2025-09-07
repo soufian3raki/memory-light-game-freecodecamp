@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Memory Light Game — Neon Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app" role="application" aria-label="Memory Light Game">
+
+        <div class="board" id="board">
+            <div class="pad" id="pad1" data-color="1" aria-label="red pad" tabindex="0">1</div>
+            <div class="pad" id="pad2" data-color="2" aria-label="orange pad" tabindex="0">2</div>
+            <div class="pad" id="pad3" data-color="3" aria-label="green pad" tabindex="0">3</div>
+            <div class="pad" id="pad4" data-color="4" aria-label="blue pad" tabindex="0">4</div>
+        </div>
+
+        <div class="panel" id="panel">
+            <div class="title">Memory Light — Neon</div>
+            <div class="score">
+                <div class="count" id="count">--</div>
+                <div style="flex:1">
+                    <div class="row">
+                        <button class="btn primary" id="start">Start</button>
+                        <button class="btn" id="reset">Reset</button>
+                    </div>
+                    <div style="margin-top:8px;" class="notice">Get to 20 to win. Use <strong>Strict</strong> to restart
+                        on mistakes.</div>
+                </div>
+            </div>
+
+            <div class="row">
+                <label class="switch"><input type="checkbox" id="strict"> <span style="margin-left:6px">Strict
+                        Mode</span></label>
+            </div>
+
+            <div class="row">
+                <div style="flex:1">
+                    <div class="notice">Status</div>
+                    <div class="status" id="status">Idle</div>
+                </div>
+            </div>
+
+            <div>
+                <div class="notice">How to play</div>
+                <div style="font-size:12px; color:var(--muted); margin-top:6px">Watch the sequence, then reproduce it.
+                    Sequence starts at 1 step and grows each successful round. Win at 20 steps.</div>
+            </div>
+
+        </div>
+
+        <footer class="hint">Tip: Click Start, then follow the neon pads. Sounds correspond to numbers 1–4. You can copy
+            this file into CodePen to submit.</footer>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
